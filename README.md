@@ -23,6 +23,20 @@ This project was created for learning and for fun.
 - Optional FPS counter
 - Save the current drawing as a PNG image
 
+## Screenshots
+
+### Drawing
+
+![Air Canvas drawing with hand tracking](assets/screenshots/drawing.png)
+
+### Changing colors
+
+![Air Canvas showing a color change](assets/screenshots/color-change.png)
+
+### Clearing the canvas
+
+![Air Canvas after the canvas has been cleared](assets/screenshots/clear-canvas.png)
+
 ## Requirements
 
 - Windows 10 or Windows 11
@@ -88,6 +102,8 @@ air-canvas/
 |-- letters.py
 |-- requirements.txt
 |-- README.md
+|-- assets/
+|   `-- screenshots/
 |-- LICENSE
 `-- .gitignore
 ```

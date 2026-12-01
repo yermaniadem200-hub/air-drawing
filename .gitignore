@@ -13,7 +13,7 @@ __pycache__/
 .vscode/
 .idea/
 
-drawing.png
+/drawing.png
 *.log
 .DS_Store
 Thumbs.db
